@@ -67,7 +67,7 @@ export default function TestimonialCard({ item }: TestimonialCardProps) {
           <span className="text-[11px] font-medium text-stone-400 shrink-0">{item.date}</span>
         </div>
 
-        {/* Consulted Astrologer Tag (Works cleanly in both Dark & Light mode) */}
+        
         <div className="mt-3.5 px-3.5 py-2 rounded-xl bg-stone-900 border border-stone-800 flex items-center justify-between text-xs">
           <span className="text-stone-400 font-medium">
             Consulted: <strong className="text-amber-400 font-bold">{item.consultedWith}</strong>

@@ -8,13 +8,7 @@ import BrandLogo from '@/components/atoms/BrandLogo';
 import Button from '@/components/atoms/Button';
 import ThemeToggle from '@/components/atoms/ThemeToggle';
 
-interface NavbarProps {
-  walletBalance?: number;
-  onRechargeClick?: () => void;
-}
-
-export default function Navbar(_props: NavbarProps) {
-  void _props;
+export default function Navbar() {
   const pathname = usePathname();
 
   return (
@@ -31,19 +25,52 @@ export default function Navbar(_props: NavbarProps) {
           >
             Home
           </Link>
-          <Link href="/#astrologers" className="hover:text-amber-500 dark:hover:text-amber-400 transition-colors">
+          <Link
+            href="/talk-to-astrologer"
+            className={`hover:text-amber-500 dark:hover:text-amber-400 transition-colors ${
+              pathname === '/talk-to-astrologer'
+                ? 'text-amber-600 dark:text-amber-400 font-semibold'
+                : ''
+            }`}
+          >
             Chat with Astrologer
           </Link>
-          <Link href="/#horoscope" className="hover:text-amber-500 dark:hover:text-amber-400 transition-colors">
+          <Link
+            href="/daily-horoscope"
+            className={`hover:text-amber-500 dark:hover:text-amber-400 transition-colors ${
+              pathname === '/daily-horoscope'
+                ? 'text-amber-600 dark:text-amber-400 font-semibold'
+                : ''
+            }`}
+          >
             Daily Horoscope
           </Link>
-          <Link href="/#kundli" className="hover:text-amber-500 dark:hover:text-amber-400 transition-colors">
+          <Link
+            href="/free-kundli"
+            className={`hover:text-amber-500 dark:hover:text-amber-400 transition-colors ${
+              pathname === '/free-kundli' || pathname === '/kundli-matching'
+                ? 'text-amber-600 dark:text-amber-400 font-semibold'
+                : ''
+            }`}
+          >
             Free Kundli &amp; Matching
+          </Link>
+          <Link
+            href="/blog"
+            className={`hover:text-amber-500 dark:hover:text-amber-400 transition-colors ${
+              pathname === '/blog'
+                ? 'text-amber-600 dark:text-amber-400 font-semibold'
+                : ''
+            }`}
+          >
+            Journal
           </Link>
           <Link
             href="/about-us"
             className={`hover:text-amber-500 dark:hover:text-amber-400 transition-colors ${
-              pathname === '/about-us' ? 'text-amber-600 dark:text-amber-400 font-semibold' : ''
+              pathname === '/about-us'
+                ? 'text-amber-600 dark:text-amber-400 font-semibold'
+                : ''
             }`}
           >
             About Us
@@ -54,9 +81,9 @@ export default function Navbar(_props: NavbarProps) {
           {/* ☀️ / 🌙 Dark & Light Mode Switcher */}
           <ThemeToggle />
 
-          <Link href="/#download-app">
+          <Link href="/contact">
             <Button variant="primary" size="sm">
-              Contact
+              Contact Us
             </Button>
           </Link>
         </div>

@@ -6,7 +6,7 @@ import { Astrologer } from '@/config/siteConfig';
 interface AstrologerCardProps {
   astro: Astrologer;
   onConsult: (astro: Astrologer, mode: string) => void;
-  variant?: 'slider' | 'grid'; // 'slider' shows Chat + Call; 'grid' shows full-width Chat now + strikethrough price
+  variant?: 'slider' | 'grid'; 
 }
 
 export default function AstrologerCard({
@@ -18,7 +18,7 @@ export default function AstrologerCard({
 
   return (
     <div className="relative overflow-hidden rounded-3xl bg-[#111214] border border-stone-800/90 hover:border-amber-500/40 p-5 transition-all duration-300 flex flex-col justify-between group">
-      {/* Subtle Top-Right Golden Radial Glow (Just like the video) */}
+      
       <div
         className="pointer-events-none absolute -top-12 -right-12 w-36 h-36 rounded-full opacity-35 group-hover:opacity-55 transition-opacity"
         style={{

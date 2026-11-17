@@ -26,7 +26,7 @@ export default function ZodiacPill({
         />
       </div>
 
-      {/* Zodiac Sign Name Only (No Dates) - Works in both Dark & Light Mode */}
+      {/* Zodiac Sign */}
       <h3 className="mt-4 text-base sm:text-lg font-bold text-white tracking-tight group-hover:text-amber-400 transition-colors">
         {sign.name}
       </h3>

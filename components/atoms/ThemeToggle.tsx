@@ -4,7 +4,7 @@
 import React, { useEffect, useSyncExternalStore } from 'react';
 import { Sun, Moon } from 'lucide-react';
 
-// Custom event listener to sync theme changes across the client
+
 function subscribe(callback: () => void) {
   window.addEventListener('storage', callback);
   window.addEventListener('astro-theme-change', callback);
@@ -14,13 +14,13 @@ function subscribe(callback: () => void) {
   };
 }
 
-// Client-side snapshot (reads from localStorage)
+
 function getSnapshot(): 'dark' | 'light' {
   const saved = localStorage.getItem('astro-theme');
   return saved === 'light' ? 'light' : 'dark';
 }
 
-// Server-side snapshot (always returns 'dark' during SSR so hydration never fails)
+
 function getServerSnapshot(): 'dark' | 'light' {
   return 'dark';
 }

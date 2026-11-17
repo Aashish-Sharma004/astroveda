@@ -69,7 +69,7 @@ export default function HeroSection() {
 
       {/* Top Radial Golden Spotlight */}
       <div
-        className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[750px] h-[380px] rounded-full opacity-65 blur-[50px]"
+        className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-187 h-[380px] rounded-full opacity-65 blur-[50px]"
         style={{
           background: 'radial-gradient(circle, rgba(245, 158, 11, 0.35) 0%, transparent 65%)'
         }}
